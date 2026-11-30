@@ -1,0 +1,7 @@
+# Saved model files
+*.keras
+*.h5
+
+# Notebook temporary files
+.ipynb_checkpoints/
+__pycache__/
